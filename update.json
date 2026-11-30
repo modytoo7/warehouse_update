@@ -1,10 +1,10 @@
 {
-  "version": "1.37",
+  "version": "2.0",
   "url": "https://github.com/modytoo7/warehouse_update/releases/latest/download/warehouse_app.exe",
-  "sha256": "35e2983b5ad67b56c29b08e7d31e35e3bd6e53698189cbb3aba80eaeb7cd1ff8",
+  "sha256": "a496282c51059aa032ce4583317435f94f989b7f0ea45c8c74f701fd75fc1a55",
   "release_notes": {
     "ar": [
-      " تعديلات في اعدادت شاشة التكويد  . تعديلات في الدخول وازرار الكيبورد  .",
+      " تعديل في التحقق من التحديث والتحديث المحلي  .",
       "بعض التعديلات الهامة."
     ],
     "en": [
@@ -13,6 +13,5 @@
     ]
   }
 }
-
 
 
