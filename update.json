@@ -1,10 +1,10 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "url": "https://github.com/modytoo7/warehouse_update/releases/latest/download/warehouse_app.exe",
-  "sha256": "a496282c51059aa032ce4583317435f94f989b7f0ea45c8c74f701fd75fc1a55",
+  "sha256": "3fd446c66853ba96934fd4c4f3f8339fa3a67a652d086d923fdbca7a82d4b7e4",
   "release_notes": {
     "ar": [
-      " تعديل في التحقق من التحديث والتحديث المحلي  .",
+      " تعديل في اعدادت شاشة التكويد . تصنيفات فرعية . تعديلات في شاشة التحويلات  .",
       "بعض التعديلات الهامة."
     ],
     "en": [
